@@ -27,26 +27,6 @@ Dự án tập trung vào trải nghiệm người dùng, khả năng trình bà
 - Thư viện hình ảnh và video tăng tính trực quan, góp phần nâng cao hiệu quả truyền thông.
 - Khu vực quản trị nội dung giúp quản lý bài viết, danh mục, media, người dùng và dữ liệu hệ thống.
 
-## 🖼️ Ảnh giao diện
-
-### Trang chủ
-![z7715343151002_133ae2e7690ef1cebf9c8c50b9ca986f](https://github.com/user-attachments/assets/b6d62dfb-16fd-4bb3-b719-20032798882e)
-
-### Trang tin tức
-```md
-![Trang tin tức](https://placehold.co/1200x675?text=Trang+tin+tuc)
-```
-
-### Trang dịch vụ
-```md
-![Trang dịch vụ](https://placehold.co/1200x675?text=Trang+dich+vu)
-```
-
-### Trang quản trị
-```md
-![Trang quản trị](https://placehold.co/1200x675?text=Trang+quan+tri)
-```
-
 ## 🧰 Công nghệ sử dụng
 
 ### Nền tảng chính
