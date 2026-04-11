@@ -30,10 +30,7 @@ Dự án tập trung vào trải nghiệm người dùng, khả năng trình bà
 ## 🖼️ Ảnh giao diện
 
 ### Trang chủ
-```md
-![Trang chủ](https://placehold.co/1200x675?text=Trang+chu+Website+Quang+ba+Phuong%2FXa)
-```![z7715343151002_133ae2e7690ef1cebf9c8c50b9ca986f](https://github.com/user-attachments/assets/5a8b0588-c7b0-4492-9a07-914ebf308d85)
-
+![z7715343151002_133ae2e7690ef1cebf9c8c50b9ca986f](https://github.com/user-attachments/assets/b6d62dfb-16fd-4bb3-b719-20032798882e)
 
 ### Trang tin tức
 ```md
