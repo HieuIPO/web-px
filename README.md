@@ -29,12 +29,11 @@ Dự án tập trung vào trải nghiệm người dùng, khả năng trình bà
 
 ## 🖼️ Ảnh giao diện
 
-Bạn có thể thay trực tiếp các link ảnh mẫu bên dưới bằng ảnh chụp màn hình giao diện do bạn thiết kế.
-
 ### Trang chủ
 ```md
 ![Trang chủ](https://placehold.co/1200x675?text=Trang+chu+Website+Quang+ba+Phuong%2FXa)
-```
+```![z7715343151002_133ae2e7690ef1cebf9c8c50b9ca986f](https://github.com/user-attachments/assets/5a8b0588-c7b0-4492-9a07-914ebf308d85)
+
 
 ### Trang tin tức
 ```md
